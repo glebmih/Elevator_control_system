@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Info File="resources/scripts/initialization/load_constants.m" GroupUUID="default" Icon="" Name="load_constants" Type="StartUp" Visible="1">
+    <Extension Name="StartUpPrev" Value="HEAD"/>
+</Info>
