@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Info File="resources/scripts/run_tests.m" GroupUUID="default" Icon="" Name="run_tests" Type="Basic" Visible="1"/>
+<Info File="scripts/run_tests.m" GroupUUID="default" Icon="" Name="run_tests" Type="Basic" Visible="1"/>

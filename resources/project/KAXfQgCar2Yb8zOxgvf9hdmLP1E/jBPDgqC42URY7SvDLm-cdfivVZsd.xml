@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Info File="resources/scripts/deinitialization/unload_workspace.m" GroupUUID="default" Icon="" Name="unload_workspace" Type="Shutdown" Visible="1">
+<Info File="scripts/deinitialization/unload_workspace.m" GroupUUID="default" Icon="" Name="unload_workspace" Type="Shutdown" Visible="1">
     <Extension Name="ShutdownPrev" Value="07f1a286-5bc0-4f4f-8034-614166224347"/>
 </Info>
